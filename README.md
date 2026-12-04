@@ -14,10 +14,16 @@ I'm a Computer Science and Engineering graduate passionate about developing web 
 
 ### 🚀 Projects
 
-- **Jobify:** Django-based Job Portal with user authentication and job management.
+- **Jobify – Job Portal:** Django-based job portal with user authentication and CRUD operations. (Ongoing)
 - **BiasGuard:** AI-based recruitment fairness and bias mitigation project.
 - **Career Route Map Generator:** Web application for personalised career recommendations.
 - **Expense Tracker:** Web-based expense management application.
+
+### 🔗 Project Repositories
+
+- [Jobify](In Progress)
+- [BiasGuard](https://github.com/crathira7687/Bias-Guard.git)
+- [Expense Tracker](https://github.com/crathira7687/expense-tracker-athira-c-r.git)
 
 ### 💼 Internship Experience
 
